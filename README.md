@@ -24,5 +24,3 @@ No DOS SDK or 32-bit C library is needed.
   exercises the settings and modem keys, dials, checks an ANSI response,
   transmits typed bytes and quits. Set `SNAPSHOTS=1` to capture screens
   with xwd. DOSBox reports DOS 6.22 for this test; it is not a real DOS boot.
-- `make dist` builds a DOS-ready ZIP with CRLF documentation and a separate
-  source ZIP for modern development systems.
