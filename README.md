@@ -1,12 +1,10 @@
 # DOSonline!
 
-A standalone MS-DOS 6.22 port of CommodoreOnline! for 386 and newer PCs.
+A standalone MS-DOS 6.22 program for 386 and newer PCs.
 Run `ONLINE.COM` in DOS. See [the user manual](Manual.md) for wiring, keys,
 modem setup and DOSBox configuration.
 
-The Commodore terminal parser, AT command builders, modem reply detection,
-function keys and settings flow are adapted from `commodoreOnline!`. The
-PC front end uses BIOS keyboard services, direct color text memory, polled
+The PC front end uses BIOS keyboard services, direct color text memory, polled
 8250-compatible UARTs and PIT channel 2 for nonblocking speaker cues.
 The freestanding GCC `-m16` build uses 386 instructions in real mode. DOS
 loads the flat COM image at offset 100h, with code, data and stack in one
